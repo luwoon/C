@@ -70,7 +70,7 @@ int point(string word)
 }
 
 
-\\ Readability test based on Coleman-Liau index 
+// Readability test based on Coleman-Liau index 
 
 #include <cs50.h>
 #include <math.h>
@@ -145,7 +145,7 @@ int letter_count(string text)
 }
 
 
-\\ Text encryptor using specified integer key
+// Text encryptor using specified integer key
 
 #include <cs50.h>
 #include <ctype.h>
@@ -196,7 +196,7 @@ string encrypt(int key, string plain_text)
 }
 
 
-\\ Text encryptor using specified 26-character key
+// Text encryptor using specified 26-character key
 
 #include <cs50.h>
 #include <ctype.h>
