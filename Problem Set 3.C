@@ -4,7 +4,7 @@
 #include <stdio.h>
 #include <string.h>
 
-// Max number of candidates
+// Maximum number of candidates
 #define MAX 9
 
 // Candidates have name and vote count
